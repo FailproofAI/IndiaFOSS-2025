@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/exospherehost/IndiaFOSS-2025#readme",
   "dependencies": {
-    "@google/genai": "^1.20.0",
+    "@google/genai": "^1.52.0",
     "dotenv": "^17.2.2",
     "exospherehost": "^0.0.1-b1"
   }
